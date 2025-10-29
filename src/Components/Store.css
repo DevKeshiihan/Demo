@@ -1,0 +1,33 @@
+.store-page {
+  min-height: 100vh;
+  padding-top: 80px;
+}
+
+.store-hero {
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.store-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.store-hero p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.store-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+@media (max-width: 768px) {
+  .store-hero h1 {
+    font-size: 2rem;
+  }
+}
